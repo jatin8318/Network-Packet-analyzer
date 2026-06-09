@@ -1,0 +1,12 @@
+# Network Packet Analyzer — Requirements
+# All modules below are from Python standard library (no pip install needed)
+# Python 3.7+ required
+
+# Standard library (built-in):
+#   socket, struct, textwrap, os, sys, time, json, argparse
+#   datetime, collections
+
+# Optional — for future extensions:
+# scapy>=2.5.0        # Advanced packet crafting/injection
+# colorama>=0.4.6     # Windows ANSI color support
+# flask>=3.0.0        # Web dashboard UI

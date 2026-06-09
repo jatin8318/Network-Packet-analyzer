@@ -1,0 +1,53 @@
+{
+  "capture_start": "2025-06-01T14:30:22.183412",
+  "capture_end":   "2025-06-01T14:35:47.901234",
+  "total_packets": 312,
+  "protocol_count": {
+    "TCP":  218,
+    "UDP":   71,
+    "ICMP":  23
+  },
+  "top_src_ips": {
+    "192.168.1.10":  87,
+    "192.168.1.15":  63,
+    "45.33.32.156":  54,
+    "10.0.0.5":      48,
+    "172.16.0.3":    33,
+    "198.51.100.77": 27
+  },
+  "top_dst_ports": {
+    "443":  104,
+    "80":    67,
+    "53":    44,
+    "22":    31,
+    "4444":  12,
+    "23":     8,
+    "8080":   6
+  },
+  "alerts": [
+    {
+      "time":   "14:32:11",
+      "type":   "PORT SCAN",
+      "detail": "45.33.32.156 scanned 18 unique ports in 3s",
+      "src_ip": "45.33.32.156"
+    },
+    {
+      "time":   "14:33:05",
+      "type":   "SUSPICIOUS PORT",
+      "detail": "Port 4444 (Metasploit default listener) → 45.33.32.156 ↔ 192.168.1.10",
+      "src_ip": "45.33.32.156"
+    },
+    {
+      "time":   "14:34:22",
+      "type":   "SYN FLOOD",
+      "detail": "198.51.100.77 sent 25 SYN packets in 5s",
+      "src_ip": "198.51.100.77"
+    },
+    {
+      "time":   "14:34:51",
+      "type":   "SUSPICIOUS PORT",
+      "detail": "Port 23 (Telnet — unencrypted) → 192.168.1.15 ↔ 10.0.0.5",
+      "src_ip": "192.168.1.15"
+    }
+  ]
+}
