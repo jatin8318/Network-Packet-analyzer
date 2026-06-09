@@ -43,8 +43,8 @@ network-packet-analyzer/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/network-packet-analyzer.git
-cd network-packet-analyzer
+[git clone (https://github.com/jatin8318/Network-Packet-analyzer.git)
+cd Network-Packet-analyzer
 ```
 
 ### 2. Run the demo (no root needed)
@@ -274,4 +274,4 @@ MIT License — free to use, modify, and distribute with attribution.
 
 **Navneet Yadav**  
 BCA Graduate · Cybersecurity Researcher  
-[GitHub](https://github.com/YOUR_USERNAME) · [Portfolio](https://YOUR_PORTFOLIO_URL)
+[GitHub]((https://github.com/jatin8318)) 
